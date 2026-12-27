@@ -150,15 +150,21 @@ main{max-width:1180px;margin:0 auto;padding:20px 18px}
 /* ---------- Cooking overlay ---------- */
 .cook{
   position:fixed;inset:0;z-index:100;background:var(--bg);
-  display:flex;flex-direction:column;padding:18px;overflow-y:auto;
+  display:flex;flex-direction:column;overflow:hidden;
+  padding:calc(14px + var(--st)) calc(14px + var(--sr)) calc(12px + var(--sb)) calc(14px + var(--sl));
 }
 .cook-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:18px}
+.cook-top .btn{flex:none;white-space:nowrap}
 .cook-title{font-size:13px;font-weight:700;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .counter{
   font-variant-numeric:tabular-nums;font-size:13px;font-weight:800;background:var(--card);
   border:1px solid var(--line);padding:5px 12px;border-radius:99px;flex:none;
 }
-.cook-body{flex:1;display:flex;flex-direction:column;justify-content:center;max-width:760px;margin:0 auto;width:100%;gap:22px}
+.cook-body{
+  flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:4px 4px 10px;
+  display:flex;flex-direction:column;justify-content:safe center;max-width:768px;margin:0 auto;width:100%;gap:22px;
+}
+.cook-body > *{flex:none}
 .cook-text{font-size:26px;font-weight:700;line-height:1.35;letter-spacing:-.5px;text-align:center}
 @media(min-width:700px){.cook-text{font-size:32px}}
 .dialgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
@@ -190,8 +196,8 @@ main{max-width:1180px;margin:0 auto;padding:20px 18px}
 .tbtn.sec:hover{background:var(--accent-soft);color:var(--accent-d);transform:scale(1.05)}
 .progress{height:5px;background:var(--line);border-radius:99px;overflow:hidden;margin-top:6px}
 .progress i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),var(--accent-d));border-radius:99px;transition:width .35s}
-.cook-nav{display:flex;gap:10px;justify-content:center;padding-top:6px}
-.cook-nav .btn{min-width:130px;text-align:center;padding:14px}
+.cook-nav{flex:none;display:flex;gap:10px;justify-content:center;width:100%;max-width:760px;margin:0 auto;padding-top:12px}
+.cook-nav .btn{flex:1;max-width:240px;text-align:center;padding:14px}
 
 /* ---------- Shopping ---------- */
 .shoplist{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
@@ -232,12 +238,100 @@ main{max-width:1180px;margin:0 auto;padding:20px 18px}
 .seg button{flex:1;padding:8px;border-radius:7px;font-size:13px;font-weight:650;color:var(--muted)}
 .seg button.active{background:var(--card);color:var(--ink);box-shadow:var(--shadow)}
 .toast{
-  position:fixed;bottom:22px;left:50%;transform:translate(-50%,90px);
+  position:fixed;bottom:22px;left:50%;transform:translate(-50%,240px);
   background:var(--ink);color:var(--bg);padding:12px 20px;border-radius:12px;
   font-size:13.5px;font-weight:600;z-index:300;transition:transform .28s cubic-bezier(.2,.8,.3,1);
   box-shadow:0 8px 28px rgba(0,0,0,.3);
+  width:max-content;max-width:calc(100vw - 32px);text-align:center;pointer-events:none;
 }
 .toast.show{transform:translate(-50%,0)}
+
+/* ---------- Phones and touch screens ---------- */
+:root{
+  --st:env(safe-area-inset-top,0px); --sr:env(safe-area-inset-right,0px);
+  --sb:env(safe-area-inset-bottom,0px); --sl:env(safe-area-inset-left,0px);
+}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+button,label,.rcard{touch-action:manipulation}
+/* Keep content clear of the notch and the home bar */
+.topbar{padding:calc(12px + var(--st)) calc(18px + var(--sr)) 12px calc(18px + var(--sl))}
+main{padding-left:calc(18px + var(--sl));padding-right:calc(18px + var(--sr))}
+body{padding-bottom:calc(40px + var(--sb))}
+.modal{padding:calc(20px + var(--st)) calc(20px + var(--sr)) calc(20px + var(--sb)) calc(20px + var(--sl));overscroll-behavior:contain}
+.toast{bottom:calc(22px + var(--sb))}
+.cook:not(.hidden) ~ .toast{bottom:calc(92px + var(--sb))}
+
+@media (pointer:coarse){
+  /* iOS zooms the page when a focused field is smaller than 16px */
+  .search input,.field input,.field textarea,.field select{font-size:16px}
+  .tabs button,.chip,.btn,.btn.sm,.seg button,.back{min-height:44px}
+  .search input{min-height:44px}
+  .fav,.shop-item .x{width:44px;height:44px;display:grid;place-items:center;padding:0}
+  .fav{top:4px;right:4px;font-size:21px;opacity:.55}
+  .rcard h3{padding-right:34px}
+  .shop-item{padding:4px 6px 4px 16px;min-height:52px}
+  .shop-item .x{font-size:22px;opacity:.55}
+  .ing{min-height:44px;padding:10px 0}
+  .ing input,.shop-item input{width:22px;height:22px;margin-top:0}
+  .srclink{display:inline-block;padding:11px 0;margin:-11px 0}
+}
+@media (hover:none){
+  .rcard:hover{transform:none}
+  .fav:hover{transform:none;opacity:.55}
+  .fav.on,.fav.on:hover{opacity:1}
+  .tbtn:hover,.tbtn.sec:hover{transform:none}
+}
+@media (max-width:560px){
+  .topbar{gap:10px;flex-wrap:nowrap;padding:calc(8px + var(--st)) calc(14px + var(--sr)) 8px calc(14px + var(--sl))}
+  .brand{gap:9px;min-width:0}
+  .brand .sub{display:none}
+  .brand h1{font-size:14px;line-height:1.2}
+  .logo{width:38px;height:38px;border-radius:11px;font-size:12.5px;flex:none}
+  .tabs{gap:2px;flex:none}
+  .tabs button{padding:8px 11px}
+  main{padding:14px calc(14px + var(--sr)) 14px calc(14px + var(--sl))}
+  .toolbar .search{flex-basis:100%}
+  #btnAdd,#btnExport{flex:1}
+  .dhead{padding:18px}
+  .dstats{gap:14px 20px}
+  .actions .btn{flex:1 1 auto}
+  #btnCook{flex-basis:100%}
+  .panel{padding:18px 16px}
+  .sheet{padding:18px}
+  .cook-text{font-size:22px;line-height:1.3}
+  .dcard{padding:10px 8px}
+  .dcard .v{margin-top:2px}
+  .cook-body{gap:14px}
+  .timerbox{padding:14px}
+  .timerbig{font-size:50px}
+}
+/* Small phones: timer and its buttons share one row */
+@media (max-width:560px) and (max-height:640px){
+  .cook-top{margin-bottom:8px}
+  .cook-body{gap:10px}
+  .cook-text{font-size:19px}
+  .dialgrid{gap:8px}
+  .dcard{padding:6px}
+  .dcard .v{font-size:17px}
+  .timerbox{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:0 18px;padding:10px 14px}
+  .timerbox .progress{flex:0 0 100%;margin-top:10px !important}
+  .timerbig{font-size:42px}
+  .timerctrl{margin-top:0}
+  .tbtn{width:48px;height:48px}
+  .cook-nav .btn{padding:10px}
+}
+/* Phone held sideways: instructions on the left, timer on the right */
+@media (max-height:500px) and (min-width:560px){
+  .cook-top{margin-bottom:8px}
+  .cook-body{max-width:none;display:grid;grid-template-columns:1.25fr 1fr;gap:12px 18px;align-content:safe center;align-items:center}
+  .cook-text{font-size:20px;line-height:1.3;text-align:left;grid-column:1}
+  .dialgrid{grid-column:1;gap:8px}
+  .dcard{padding:8px 4px}
+  .dcard .v{font-size:15px;margin-top:2px}
+  .timerbox{grid-column:2;grid-row:1 / span 2;padding:14px}
+  .timerbig{font-size:46px}
+  .cook-nav .btn{padding:10px 14px}
+}
 </style>
 </head>
 <body>
@@ -323,6 +417,7 @@ const LS = { recipes:'tm6_recipes_v1', shop:'tm6_shop_v1', favs:'tm6_favs_v1' };
 
 const state = {
   view:'recipes',
+  listY:0,
   recipes:[],
   shop:[],
   favs:new Set(),
@@ -400,8 +495,42 @@ function toast(msg){
 }
 function uid(){ return 'c' + Date.now().toString(36) + Math.random().toString(36).slice(2,6); }
 
-/* ---------- Views ---------- */
+/* ---------- Views ----------
+   Every screen has a browser history entry, so a phone's Back button or swipe closes
+   the current screen instead of leaving the app. Entry: {v:view, id:recipe, d:depth, cook, modal} */
+function pushScreen(st){
+  history.pushState({ v:state.view, id:state.currentId, ...st, d:(history.state?.d || 0) + 1 }, '');
+}
+function goHome(){
+  const d = history.state?.d || 0;
+  if(d) history.go(-d); else showScreen({ v:'recipes' });
+}
+function openShop(){
+  if(state.view === 'shop') return;
+  pushScreen({ v:'shop' });
+  setView('shop');
+}
+function showScreen(st){
+  if(st.v === state.view && (st.v !== 'detail' || st.id === state.currentId)) return;
+  if(st.v === 'detail'){
+    state.currentId = st.id;
+    if(!state.recipes.some(r => r.id === st.id)){ setView('recipes'); return; }
+    renderDetail();
+  }
+  setView(st.v);
+}
+function onBack(e){
+  const st = e.state || { v:'recipes', d:0 };
+  if(state.cook.recipe && !st.cook){
+    if(!mayLeaveCook()){ pushScreen({ d:0, cook:true }); return; }
+    closeCook(true);
+  }
+  if(!$('#modal').classList.contains('hidden') && !st.modal) closeModal(true);
+  showScreen(st);
+}
+
 function setView(v){
+  if(state.view === 'recipes' && v !== 'recipes') state.listY = window.scrollY;
   state.view = v;
   ['recipes','detail','shop'].forEach(name=>{
     document.getElementById('view-' + name).classList.toggle('hidden', name !== v);
@@ -410,7 +539,7 @@ function setView(v){
     b.classList.toggle('active', b.dataset.view === v || (v === 'detail' && b.dataset.view === 'recipes'));
   });
   if(v === 'shop') renderShop();
-  window.scrollTo(0,0);
+  window.scrollTo(0, v === 'recipes' ? state.listY : 0);
 }
 
 /* ---------- Recipe list ---------- */
@@ -456,6 +585,7 @@ function renderGrid(){
 
 /* ---------- Detail ---------- */
 function openRecipe(id){
+  pushScreen({ v:'detail', id });
   state.currentId = id;
   renderDetail();
   setView('detail');
@@ -520,7 +650,7 @@ function renderDetail(){
     </div>
   `;
 
-  $('#btnBack').onclick = ()=> setView('recipes');
+  $('#btnBack').onclick = goHome;
   $('#btnCook').onclick = ()=> openCook(r.id);
   $('#btnShop').onclick = ()=> addToShop(r);
   $('#btnFav').onclick = ()=>{
@@ -531,7 +661,7 @@ function renderDetail(){
   if(del) del.onclick = ()=>{
     if(!confirm(`Delete "${r.title}"?`)) return;
     state.recipes = state.recipes.filter(x=>x.id !== r.id);
-    save(); renderChips(); renderGrid(); setView('recipes');
+    save(); renderChips(); renderGrid(); goHome();
     toast('Recipe deleted');
   };
 
@@ -593,11 +723,38 @@ function renderShop(){
 }
 
 /* ---------- Guided cooking ---------- */
+/* Phones only allow sound that a tap has unlocked, so startTimer() calls this too */
+let audioCtx = null;
+function unlockAudio(){
+  const Ctx = window.AudioContext || window.webkitAudioContext;
+  if(!Ctx) return null;
+  try{
+    audioCtx = audioCtx || new Ctx();
+    if(audioCtx.state !== 'running') audioCtx.resume().catch(()=>{});
+  }catch(e){}
+  return audioCtx;
+}
+
+/* Keep the screen on while cooking. The browser drops the lock when the app is hidden. */
+let wakeLock = null;
+async function keepAwake(){
+  if(!('wakeLock' in navigator) || !state.cook.recipe || document.hidden) return;
+  if(wakeLock && !wakeLock.released) return;
+  try{
+    const lock = await navigator.wakeLock.request('screen');
+    if(!state.cook.recipe || (wakeLock && !wakeLock.released)) lock.release();
+    else wakeLock = lock;
+  }catch(e){}
+}
+function allowSleep(){
+  if(wakeLock) wakeLock.release().catch(()=>{});
+  wakeLock = null;
+}
+
 function beep(times = 2){
   try{
-    const Ctx = window.AudioContext || window.webkitAudioContext;
-    if(!Ctx) return;
-    const ctx = new Ctx();
+    const ctx = unlockAudio();
+    if(!ctx) return;
     for(let i = 0; i < times; i++){
       const t0 = ctx.currentTime + i * 0.32;
       const o = ctx.createOscillator(), g = ctx.createGain();
@@ -616,16 +773,26 @@ function openCook(id){
   const r = state.recipes.find(x=>x.id === id);
   if(!r || !(r.steps||[]).length){ toast('This recipe has no steps'); return; }
   state.cook = { recipe:r, step:0, remaining:0, running:false, timerId:null };
+  pushScreen({ cook:true });
+  keepAwake();
   document.body.style.overflow = 'hidden';
   $('#cook').classList.remove('hidden');
   loadStep();
 }
 
-function closeCook(){
+function mayLeaveCook(){
+  const c = state.cook;
+  return !(c.running || c.remaining > 0) || confirm('Exit guided cooking?');
+}
+
+function closeCook(viaBack){
+  if(!state.cook.recipe) return;
   stopTimer();
+  allowSleep();
   state.cook.recipe = null;
   document.body.style.overflow = '';
   $('#cook').classList.add('hidden');
+  if(viaBack !== true && history.state?.cook) history.back();
 }
 
 function stopTimer(){
@@ -646,22 +813,26 @@ function startTimer(){
   const c = state.cook;
   if(c.running || !c.remaining) return;
   c.running = true;
-  c.timerId = setInterval(()=>{
-    c.remaining--;
-    if(c.remaining <= 0){
-      c.remaining = 0;
-      stopTimer();
-      beep(3);
-      const t = document.getElementById('cookTimer');
-      if(t){ t.textContent = '00:00'; t.classList.add('done'); }
-      const b = document.getElementById('tbtnPlay');
-      if(b) b.textContent = '✓';
-      toast('Step complete');
-      return;
-    }
-    tickTimer();
-  }, 1000);
+  unlockAudio();
+  /* Count to a clock time: phones pause intervals while the screen is off */
+  c.endAt = Date.now() + c.remaining * 1000;
+  c.timerId = setInterval(updateTimer, 250);
   tickTimer();
+}
+
+function updateTimer(){
+  const c = state.cook;
+  if(!c.running) return;
+  c.remaining = Math.max(0, Math.ceil((c.endAt - Date.now()) / 1000));
+  tickTimer();
+  if(c.remaining > 0) return;
+  stopTimer();
+  beep(3);
+  const t = document.getElementById('cookTimer');
+  if(t) t.classList.add('done');
+  const b = document.getElementById('tbtnPlay');
+  if(b) b.textContent = '✓';
+  toast('Step complete');
 }
 
 function tickTimer(){
@@ -727,21 +898,16 @@ function renderCook(){
         ` : `<div class="hint" style="margin-top:6px">No timer for this step — tap Next when ready.</div>`}
       </div>
 
-      <div class="progress"><i style="width:${progress}%"></i></div>
+    </div>
 
-      <div class="cook-nav">
-        <button class="btn ghost" id="btnPrev" ${c.step === 0 ? 'disabled style="opacity:.4"' : ''}>← Previous</button>
-        <button class="btn" id="btnNext">${c.step === total - 1 ? 'Finish ✓' : 'Next →'}</button>
-      </div>
+    <div class="progress" style="flex:none"><i style="width:${progress}%"></i></div>
+    <div class="cook-nav">
+      <button class="btn ghost" id="btnPrev" ${c.step === 0 ? 'disabled style="opacity:.4"' : ''}>← Previous</button>
+      <button class="btn" id="btnNext">${c.step === total - 1 ? 'Finish ✓' : 'Next →'}</button>
     </div>
   `;
 
-  $('#btnExitCook').onclick = ()=>{
-    if(state.cook.running || state.cook.remaining > 0){
-      if(!confirm('Exit guided cooking?')) return;
-    }
-    closeCook();
-  };
+  $('#btnExitCook').onclick = ()=>{ if(mayLeaveCook()) closeCook(); };
   $('#btnPrev').onclick = ()=>{
     if(state.cook.step > 0){ state.cook.step--; loadStep(); }
   };
@@ -773,9 +939,15 @@ function openModal(html){
   const m = $('#modal');
   m.innerHTML = `<div class="sheet">${html}</div>`;
   m.classList.remove('hidden');
+  document.body.style.overflow = 'hidden';
+  pushScreen({ modal:true });
   m.onclick = e=>{ if(e.target === m) closeModal(); };
 }
-function closeModal(){ $('#modal').classList.add('hidden'); $('#modal').innerHTML = ''; }
+function closeModal(viaBack){
+  $('#modal').classList.add('hidden'); $('#modal').innerHTML = '';
+  document.body.style.overflow = '';
+  if(viaBack !== true && history.state?.modal) history.back();
+}
 
 function openAddModal(){
   const cats = categories().filter(c=>c !== 'All');
@@ -965,7 +1137,7 @@ function exportRecipes(){
 function bind(){
   $('#tabs').addEventListener('click', e=>{
     const b = e.target.closest('button[data-view]');
-    if(b) setView(b.dataset.view);
+    if(b) b.dataset.view === 'shop' ? openShop() : goHome();
   });
 
   $('#search').addEventListener('input', e=>{
@@ -1009,6 +1181,11 @@ function bind(){
     toast('Shopping list cleared');
   };
 
+  window.addEventListener('popstate', onBack);
+  document.addEventListener('visibilitychange', ()=>{
+    if(!document.hidden){ updateTimer(); keepAwake(); }
+  });
+
   document.addEventListener('keydown', e=>{
     if(e.key === 'Escape'){
       if(!$('#modal').classList.contains('hidden')) closeModal();
@@ -1030,7 +1207,12 @@ async function init(){
   renderGrid();
   updateShopCount();
   bind();
+  /* After a reload, return to the recipe or list that was open */
+  history.scrollRestoration = 'manual';
+  const { v = 'recipes', id = null, d = 0 } = history.state || {};
+  history.replaceState({ v, id, d }, '');
   setView('recipes');
+  showScreen({ v, id });
 }
 init();
 
