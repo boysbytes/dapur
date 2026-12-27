@@ -1,0 +1,967 @@
+[
+  {
+    "id": "risotto",
+    "title": "Creamy Mushroom Risotto",
+    "category": "Mains",
+    "servings": 4,
+    "total": 30,
+    "ingredients": [
+      {"q":"40","u":"g","n":"Parmesan cheese, cut in pieces"},
+      {"q":"2","u":"","n":"garlic cloves"},
+      {"q":"1","u":"","n":"onion, halved"},
+      {"q":"30","u":"g","n":"olive oil"},
+      {"q":"300","u":"g","n":"Arborio rice"},
+      {"q":"100","u":"g","n":"dry white wine"},
+      {"q":"900","u":"g","n":"vegetable stock"},
+      {"q":"300","u":"g","n":"mushrooms, sliced"},
+      {"q":"30","u":"g","n":"butter"},
+      {"q":"1","u":"tsp","n":"salt"},
+      {"q":"1","u":"pinch","n":"black pepper"}
+    ],
+    "steps": [
+      {"t":"Place the Parmesan in the mixing bowl and grate.","time":10,"temp":null,"speed":10,"rev":false},
+      {"t":"Add garlic and onion, chop. Scrape down the sides of the bowl.","time":3,"temp":null,"speed":5,"rev":false},
+      {"t":"Add the olive oil and sauté.","time":180,"temp":120,"speed":1,"rev":false},
+      {"t":"Add the rice and toast.","time":120,"temp":120,"speed":1,"rev":true},
+      {"t":"Add the wine and cook.","time":120,"temp":100,"speed":1,"rev":true},
+      {"t":"Add the stock and cook until creamy.","time":840,"temp":100,"speed":1,"rev":true},
+      {"t":"Add the mushrooms, butter, salt and pepper. Stir to combine.","time":120,"temp":100,"speed":1,"rev":true},
+      {"t":"Rest for 2 minutes, then serve with the grated Parmesan.","time":120,"temp":null,"speed":null,"rev":false}
+    ]
+  },
+  {
+    "id": "bolognese",
+    "title": "Classic Bolognese Sauce",
+    "category": "Sauces",
+    "servings": 6,
+    "total": 45,
+    "ingredients": [
+      {"q":"1","u":"","n":"onion, halved"},
+      {"q":"1","u":"","n":"carrot, cut in pieces"},
+      {"q":"1","u":"","n":"celery stalk, cut in pieces"},
+      {"q":"2","u":"","n":"garlic cloves"},
+      {"q":"30","u":"g","n":"olive oil"},
+      {"q":"500","u":"g","n":"minced beef"},
+      {"q":"100","u":"g","n":"dry white wine"},
+      {"q":"700","u":"g","n":"tomato passata"},
+      {"q":"1","u":"tsp","n":"salt"},
+      {"q":"1","u":"pinch","n":"black pepper"},
+      {"q":"1","u":"tsp","n":"dried oregano"}
+    ],
+    "steps": [
+      {"t":"Place onion, carrot, celery and garlic in the mixing bowl and chop.","time":5,"temp":null,"speed":5,"rev":false},
+      {"t":"Add the olive oil and sauté.","time":300,"temp":120,"speed":1,"rev":false},
+      {"t":"Add the minced beef and cook, breaking it up with the spatula.","time":300,"temp":120,"speed":1,"rev":true},
+      {"t":"Add the wine and cook.","time":180,"temp":100,"speed":1,"rev":true},
+      {"t":"Add the passata, salt, pepper and oregano. Cook until rich and thickened.","time":1500,"temp":100,"speed":1,"rev":true},
+      {"t":"Season to taste and serve over pasta.","time":null,"temp":null,"speed":null,"rev":false}
+    ]
+  },
+  {
+    "id": "pumpkin-soup",
+    "title": "Velvety Pumpkin Soup",
+    "category": "Soups",
+    "servings": 4,
+    "total": 30,
+    "ingredients": [
+      {"q":"800","u":"g","n":"pumpkin, cut in 3 cm pieces"},
+      {"q":"1","u":"","n":"onion, halved"},
+      {"q":"1","u":"","n":"garlic clove"},
+      {"q":"20","u":"g","n":"olive oil"},
+      {"q":"500","u":"g","n":"water"},
+      {"q":"1","u":"tsp","n":"salt"},
+      {"q":"1","u":"pinch","n":"ground nutmeg"},
+      {"q":"50","u":"g","n":"cream (optional)"}
+    ],
+    "steps": [
+      {"t":"Place onion and garlic in the mixing bowl and chop.","time":3,"temp":null,"speed":5,"rev":false},
+      {"t":"Add the olive oil and sauté.","time":120,"temp":120,"speed":1,"rev":false},
+      {"t":"Add pumpkin, water and salt. Cook.","time":1200,"temp":100,"speed":1,"rev":true},
+      {"t":"Blend to a smooth soup, gradually increasing speed.","time":60,"temp":null,"speed":10,"rev":false},
+      {"t":"Add nutmeg and cream, then mix in.","time":10,"temp":null,"speed":3,"rev":false}
+    ]
+  },
+  {
+    "id": "bread",
+    "title": "Basic Bread Dough",
+    "category": "Breads",
+    "servings": 8,
+    "total": 120,
+    "ingredients": [
+      {"q":"300","u":"g","n":"water"},
+      {"q":"20","u":"g","n":"fresh yeast"},
+      {"q":"500","u":"g","n":"bread flour"},
+      {"q":"10","u":"g","n":"salt"},
+      {"q":"20","u":"g","n":"olive oil"}
+    ],
+    "steps": [
+      {"t":"Place the water and yeast in the mixing bowl and mix.","time":20,"temp":37,"speed":2,"rev":false},
+      {"t":"Add the flour, salt and oil. Knead using dough mode.","time":180,"temp":null,"speed":"dough","rev":false},
+      {"t":"Transfer to a lightly oiled bowl, cover and prove until doubled in size (about 1 hour).","time":3600,"temp":null,"speed":null,"rev":false},
+      {"t":"Shape the dough and place on a lined baking tray. Prove for a further 30 minutes.","time":1800,"temp":null,"speed":null,"rev":false},
+      {"t":"Bake in a preheated oven at 200°C for 35–40 minutes, until golden and hollow-sounding.","time":null,"temp":null,"speed":null,"rev":false}
+    ]
+  },
+  {
+    "id": "choc-mousse",
+    "title": "Dark Chocolate Mousse",
+    "category": "Desserts",
+    "servings": 4,
+    "total": 25,
+    "ingredients": [
+      {"q":"150","u":"g","n":"dark chocolate, broken in pieces"},
+      {"q":"30","u":"g","n":"butter"},
+      {"q":"3","u":"","n":"eggs, separated"},
+      {"q":"30","u":"g","n":"sugar"},
+      {"q":"1","u":"pinch","n":"salt"},
+      {"q":"200","u":"g","n":"cream"}
+    ],
+    "steps": [
+      {"t":"Place the chocolate in the mixing bowl and grate.","time":8,"temp":null,"speed":8,"rev":false},
+      {"t":"Add the butter and melt.","time":180,"temp":50,"speed":2,"rev":false},
+      {"t":"Transfer the chocolate to a bowl. Whisk the egg whites with the salt and sugar to stiff peaks.","time":null,"temp":null,"speed":null,"rev":false},
+      {"t":"Whip the cream to soft peaks.","time":null,"temp":null,"speed":null,"rev":false},
+      {"t":"Fold the yolks into the chocolate, then gently fold in the cream and the egg whites.","time":null,"temp":null,"speed":null,"rev":false},
+      {"t":"Divide into glasses and chill for at least 2 hours before serving.","time":7200,"temp":null,"speed":null,"rev":false}
+    ]
+  },
+  {
+    "id": "custard",
+    "title": "Vanilla Custard",
+    "category": "Desserts",
+    "servings": 4,
+    "total": 15,
+    "ingredients": [
+      {"q":"500","u":"g","n":"milk"},
+      {"q":"4","u":"","n":"egg yolks"},
+      {"q":"80","u":"g","n":"sugar"},
+      {"q":"1","u":"tsp","n":"vanilla extract"},
+      {"q":"1","u":"tbsp","n":"cornflour"}
+    ],
+    "steps": [
+      {"t":"Place all ingredients in the mixing bowl and mix.","time":10,"temp":null,"speed":3,"rev":false},
+      {"t":"Cook until thickened and smooth.","time":720,"temp":90,"speed":4,"rev":false},
+      {"t":"Serve warm, or pour into a dish and refrigerate until set.","time":null,"temp":null,"speed":null,"rev":false}
+    ]
+  },
+  {
+    "id": "smoothie",
+    "title": "Green Power Smoothie",
+    "category": "Drinks",
+    "servings": 2,
+    "total": 5,
+    "ingredients": [
+      {"q":"1","u":"","n":"banana"},
+      {"q":"100","u":"g","n":"baby spinach"},
+      {"q":"100","u":"g","n":"frozen mango"},
+      {"q":"250","u":"g","n":"cold water or milk"},
+      {"q":"1","u":"tbsp","n":"honey"}
+    ],
+    "steps": [
+      {"t":"Place all ingredients in the mixing bowl.","time":null,"temp":null,"speed":null,"rev":false},
+      {"t":"Blend until completely smooth.","time":60,"temp":null,"speed":10,"rev":false},
+      {"t":"Pour into glasses and serve immediately.","time":null,"temp":null,"speed":null,"rev":false}
+    ]
+  },
+  {
+    "id": "salmon",
+    "title": "Steamed Salmon & Vegetables",
+    "category": "Mains",
+    "servings": 4,
+    "total": 25,
+    "ingredients": [
+      {"q":"600","u":"g","n":"water"},
+      {"q":"4","u":"","n":"salmon fillets (about 150 g each)"},
+      {"q":"1","u":"","n":"lemon, sliced"},
+      {"q":"400","u":"g","n":"broccoli florets"},
+      {"q":"200","u":"g","n":"carrots, sliced"},
+      {"q":"1","u":"tsp","n":"salt"},
+      {"q":"1","u":"tbsp","n":"olive oil"},
+      {"q":"1","u":"pinch","n":"black pepper"}
+    ],
+    "steps": [
+      {"t":"Pour the water into the mixing bowl.","time":null,"temp":null,"speed":null,"rev":false},
+      {"t":"Place the salmon on the Varoma tray, season and top with lemon slices.","time":null,"temp":null,"speed":null,"rev":false},
+      {"t":"Arrange the vegetables in the Varoma tray, drizzle with oil and season.","time":null,"temp":null,"speed":null,"rev":false},
+      {"t":"Steam until the salmon flakes easily and the vegetables are tender.","time":1200,"temp":"Varoma","speed":1,"rev":false},
+      {"t":"Serve immediately with the cooking juices.","time":null,"temp":null,"speed":null,"rev":false}
+    ]
+  },
+  {
+    "id": "hummus",
+    "title": "Silky Hummus",
+    "category": "Sides",
+    "servings": 6,
+    "total": 10,
+    "ingredients": [
+      {"q":"2","u":"","n":"garlic cloves"},
+      {"q":"400","u":"g","n":"chickpeas, drained"},
+      {"q":"2","u":"tbsp","n":"lemon juice"},
+      {"q":"2","u":"tbsp","n":"tahini"},
+      {"q":"4","u":"tbsp","n":"olive oil"},
+      {"q":"1","u":"tsp","n":"salt"},
+      {"q":"1","u":"tsp","n":"ground cumin"},
+      {"q":"50","u":"g","n":"water"}
+    ],
+    "steps": [
+      {"t":"Place the garlic in the mixing bowl and chop.","time":3,"temp":null,"speed":5,"rev":false},
+      {"t":"Add the remaining ingredients and blend. Scrape down the sides.","time":60,"temp":null,"speed":8,"rev":false},
+      {"t":"Blend again until completely smooth and creamy.","time":60,"temp":null,"speed":8,"rev":false},
+      {"t":"Season to taste and serve with a drizzle of olive oil.","time":null,"temp":null,"speed":null,"rev":false}
+    ]
+  },
+  {
+    "id": "pancakes",
+    "title": "Pancake Batter",
+    "category": "Breakfast",
+    "servings": 4,
+    "total": 15,
+    "ingredients": [
+      {"q":"300","u":"g","n":"milk"},
+      {"q":"2","u":"","n":"eggs"},
+      {"q":"150","u":"g","n":"plain flour"},
+      {"q":"1","u":"tsp","n":"baking powder"},
+      {"q":"1","u":"pinch","n":"salt"},
+      {"q":"20","u":"g","n":"melted butter"}
+    ],
+    "steps": [
+      {"t":"Place the milk and eggs in the mixing bowl and mix.","time":10,"temp":null,"speed":4,"rev":false},
+      {"t":"Add the flour, baking powder, salt and butter. Mix to a smooth batter.","time":20,"temp":null,"speed":4,"rev":false},
+      {"t":"Rest the batter for 10 minutes.","time":600,"temp":null,"speed":null,"rev":false},
+      {"t":"Cook in a hot, lightly greased frying pan until golden on both sides.","time":null,"temp":null,"speed":null,"rev":false}
+    ]
+  },
+  {
+    "id": "green-curry",
+    "title": "Thai Green Curry",
+    "category": "Mains",
+    "servings": 4,
+    "total": 30,
+    "ingredients": [
+      {"q":"1","u":"","n":"onion, halved"},
+      {"q":"2","u":"","n":"garlic cloves"},
+      {"q":"20","u":"g","n":"fresh ginger"},
+      {"q":"20","u":"g","n":"oil"},
+      {"q":"3","u":"tbsp","n":"green curry paste"},
+      {"q":"400","u":"g","n":"coconut milk"},
+      {"q":"500","u":"g","n":"chicken breast, cubed"},
+      {"q":"150","u":"g","n":"green beans, trimmed"},
+      {"q":"1","u":"","n":"red capsicum, sliced"},
+      {"q":"1","u":"tbsp","n":"fish sauce"},
+      {"q":"1","u":"tsp","n":"sugar"},
+      {"q":"1","u":"handful","n":"Thai basil leaves"}
+    ],
+    "steps": [
+      {"t":"Place onion, garlic and ginger in the mixing bowl and chop.","time":3,"temp":null,"speed":5,"rev":false},
+      {"t":"Add the oil and sauté.","time":180,"temp":120,"speed":1,"rev":false},
+      {"t":"Add the curry paste and fry until fragrant.","time":120,"temp":120,"speed":1,"rev":false},
+      {"t":"Add the chicken and cook, stirring gently.","time":300,"temp":100,"speed":1,"rev":true},
+      {"t":"Add coconut milk, green beans, capsicum, fish sauce and sugar. Cook until the chicken is cooked through.","time":600,"temp":100,"speed":1,"rev":true},
+      {"t":"Stir through the Thai basil and serve with steamed rice.","time":null,"temp":null,"speed":null,"rev":false}
+    ]
+  },
+  {
+    "id": "lemonade",
+    "title": "Fresh Lemonade",
+    "category": "Drinks",
+    "servings": 6,
+    "total": 5,
+    "ingredients": [
+      {"q":"2","u":"","n":"lemons, halved"},
+      {"q":"100","u":"g","n":"sugar"},
+      {"q":"1000","u":"g","n":"cold water"},
+      {"q":"","u":"","n":"ice cubes, to serve"}
+    ],
+    "steps": [
+      {"t":"Place the lemons and sugar in the mixing bowl and chop.","time":10,"temp":null,"speed":10,"rev":false},
+      {"t":"Add the cold water and mix.","time":20,"temp":null,"speed":5,"rev":false},
+      {"t":"Strain into a jug and serve over ice.","time":null,"temp":null,"speed":null,"rev":false}
+    ]
+  },
+  {
+    "id": "watermelon-juice",
+    "title": "Fresh Watermelon Juice",
+    "category": "Drinks",
+    "servings": 2,
+    "total": 5,
+    "ingredients": [
+      {"q":"1000","u":"g","n":"watermelon flesh, skin removed, cut in pieces"}
+    ],
+    "steps": [
+      {"t":"Place the watermelon in the mixing bowl and blend.","time":20,"temp":null,"speed":6,"rev":false},
+      {"t":"Strain through the simmering basket to remove pulp and seeds. Serve immediately.","time":null,"temp":null,"speed":null,"rev":false}
+    ]
+  },
+  {
+    "id": "soy-milk",
+    "title": "Homemade Soy Milk",
+    "category": "Drinks",
+    "servings": 6,
+    "total": 35,
+    "ingredients": [
+      {"q":"200","u":"g","n":"dried soybeans, soaked for at least 4 hours and drained"},
+      {"q":"1200","u":"g","n":"water"},
+      {"q":"3","u":"pieces","n":"pandan leaves, tied into knots (optional)"},
+      {"q":"60-80","u":"g","n":"sugar, to taste"}
+    ],
+    "steps": [
+      {"t":"Place the soaked soybeans, water and pandan leaves (if using) in the mixing bowl. Cook.","time":1500,"temp":100,"speed":1,"rev":false},
+      {"t":"Blend at high speed until smooth.","time":120,"temp":null,"speed":10,"rev":false},
+      {"t":"Add sugar to taste and mix briefly.","time":10,"temp":null,"speed":3,"rev":false},
+      {"t":"Strain through the simmering basket if desired. Serve warm or chilled.","time":null,"temp":null,"speed":null,"rev":false}
+    ]
+  },
+  {
+    "id": "asam-fish-curry",
+    "title": "Nyonya Asam Fish Curry",
+    "category": "Mains",
+    "servings": null,
+    "total": 40,
+    "source": {"name":"Thermomix Malaysia","url":"https://thermomix.com.my/thermomix-recipes-nyonya-asam-fish-curry-with-olivia/"},
+    "ingredients": [
+      {"q":"3","u":"stalks","n":"lemongrass, white part only"},
+      {"q":"150","u":"g","n":"shallots"},
+      {"q":"20","u":"g","n":"fresh turmeric"},
+      {"q":"3","u":"","n":"garlic cloves"},
+      {"q":"5","u":"g","n":"shrimp paste (belacan)"},
+      {"q":"100","u":"g","n":"chilli paste"},
+      {"q":"2","u":"sprigs","n":"curry leaves"},
+      {"q":"30","u":"g","n":"sugar"},
+      {"q":"1","u":"tsp","n":"salt"},
+      {"q":"50","u":"g","n":"cooking oil"},
+      {"q":"2","u":"tbsp","n":"tamarind paste, deseeded"},
+      {"q":"400","u":"g","n":"water"},
+      {"q":"2","u":"","n":"torch ginger buds (bunga kantan), sliced"},
+      {"q":"300","u":"g","n":"tomatoes, cut in wedges"},
+      {"q":"500","u":"g","n":"Spanish mackerel, cut in 3–4 cm pieces"},
+      {"q":"5","u":"","n":"ladies' fingers (okra), cut in 6–7 cm lengths"}
+    ],
+    "steps": [
+      {"t":"Blend the lemongrass, shallots, turmeric and garlic. Scrape down the sides of the bowl.","time":10,"temp":null,"speed":8,"rev":false},
+      {"t":"Blend again to a finer paste. Scrape down the sides.","time":10,"temp":null,"speed":8,"rev":false},
+      {"t":"Add the shrimp paste, chilli paste, curry leaves, sugar, salt and oil, then cook. Meanwhile, stir the tamarind paste into the water in a separate bowl.","time":600,"temp":120,"speed":1,"rev":false},
+      {"t":"Insert the butterfly whisk. Add the torch ginger and the tamarind water, then cook.","time":420,"temp":120,"speed":1,"rev":true},
+      {"t":"Add the tomatoes, fish and ladies' fingers, then cook. Check that the fish flakes easily and serve straight away.","time":420,"temp":120,"speed":"spoon","rev":true}
+    ]
+  },
+  {
+    "id": "chicken-porridge",
+    "title": "Chicken Porridge (Congee)",
+    "category": "Mains",
+    "servings": 6,
+    "total": 35,
+    "source": {"name":"Thermomix Malaysia","url":"https://thermomix.com.my/save-with-thermomix-and-make-your-own-porridge/"},
+    "ingredients": [
+      {"q":"180","u":"g","n":"white rice, rinsed"},
+      {"q":"1","u":"tsp","n":"salt, to taste"},
+      {"q":"2","u":"tsp","n":"dark roasted sesame oil"},
+      {"q":"150","u":"g","n":"chicken breast, whole"},
+      {"q":"2","u":"tsp","n":"chicken stock powder"},
+      {"q":"1500","u":"g","n":"water"},
+      {"q":"1-2","u":"pinches","n":"ground white pepper"},
+      {"q":"1","u":"sprig","n":"spring onion, chopped"}
+    ],
+    "steps": [
+      {"t":"Place the rice, salt, sesame oil, chicken, stock powder and water in the mixing bowl. Rest the simmering basket on the lid instead of the measuring cup to stop splashing, then cook.","time":1500,"temp":98,"speed":1,"rev":false},
+      {"t":"Check that the chicken is cooked through. Insert the measuring cup, then shred the chicken.","time":10,"temp":null,"speed":4,"rev":true},
+      {"t":"Season with white pepper, scatter over the spring onion and serve hot.","time":null,"temp":null,"speed":null,"rev":false}
+    ]
+  },
+  {
+    "id": "penang-prawn-noodles",
+    "title": "Penang Prawn Noodles",
+    "category": "Mains",
+    "servings": null,
+    "total": 120,
+    "source": {"name":"Thermomix Malaysia","url":"https://thermomix.com.my/penang-prawn-noodle/"},
+    "ingredients": [
+      {"q":"500","u":"g","n":"medium prawns, cleaned and deveined (keep heads and shells)"},
+      {"q":"4","u":"","n":"garlic cloves (broth)"},
+      {"q":"1","u":"","n":"cinnamon stick"},
+      {"q":"10","u":"g","n":"fresh ginger, sliced"},
+      {"q":"30","u":"g","n":"Shaoxing Hua Tiao rice wine"},
+      {"q":"30","u":"g","n":"cooking oil (broth)"},
+      {"q":"2000","u":"g","n":"water"},
+      {"q":"1","u":"tbsp","n":"chicken stock powder"},
+      {"q":"10","u":"g","n":"lump sugar"},
+      {"q":"200","u":"g","n":"pork shoulder loin"},
+      {"q":"2","u":"tbsp","n":"fish sauce"},
+      {"q":"80","u":"g","n":"kangkung"},
+      {"q":"300","u":"g","n":"yellow noodles"},
+      {"q":"40","u":"g","n":"mung bean sprouts"},
+      {"q":"30","u":"g","n":"cooking oil (prawns)"},
+      {"q":"½","u":"tsp","n":"shrimp paste (belacan) (prawns)"},
+      {"q":"25","u":"g","n":"dried chillies, deseeded and soaked"},
+      {"q":"30","u":"g","n":"dried shrimp, soaked and rinsed"},
+      {"q":"70","u":"g","n":"garlic cloves (sambal)"},
+      {"q":"150","u":"g","n":"shallots"},
+      {"q":"150","u":"g","n":"cooking oil (sambal)"},
+      {"q":"2","u":"tsp","n":"shrimp paste (belacan) (sambal)"},
+      {"q":"½","u":"tsp","n":"salt"},
+      {"q":"1","u":"tbsp","n":"palm sugar"},
+      {"q":"2","u":"","n":"hard-boiled eggs, halved"},
+      {"q":"4","u":"tbsp","n":"fried shallots, to garnish"},
+      {"q":"2","u":"sprigs","n":"spring onions, chopped"}
+    ],
+    "steps": [
+      {"t":"Separate the prawn heads, shells and flesh. Set the flesh aside in the fridge.","time":null,"temp":null,"speed":null,"rev":false},
+      {"t":"Broth: place the 4 garlic cloves, prawn heads and shells, cinnamon, ginger, rice wine and 30 g oil in the mixing bowl and sauté.","time":1200,"temp":120,"speed":2,"rev":false},
+      {"t":"Blend briefly to break up the shells.","time":5,"temp":null,"speed":5,"rev":false},
+      {"t":"Add 1000 g of the water, the stock powder and lump sugar. Insert the simmering basket, put the pork in it and cook.","time":900,"temp":100,"speed":2,"rev":false},
+      {"t":"Check the pork is cooked through, then slice it thinly. Strain the broth through the simmering basket into a large bowl and stir in the fish sauce. Rinse the mixing bowl.","time":null,"temp":null,"speed":null,"rev":false},
+      {"t":"Noodles: place the remaining 1000 g water in the mixing bowl, insert the simmering basket and bring to the boil.","time":480,"temp":100,"speed":1,"rev":false},
+      {"t":"Add the kangkung, noodles and bean sprouts to the basket and cook. Lift out the basket with the spatula and rinse the bowl.","time":240,"temp":100,"speed":3,"rev":false},
+      {"t":"Prawns: place 30 g oil, the prawn flesh and ½ tsp shrimp paste in the mixing bowl and sauté. Set aside and clean the bowl.","time":180,"temp":120,"speed":"spoon","rev":true},
+      {"t":"Sambal: place the soaked chillies, dried shrimp, 70 g garlic and shallots in the mixing bowl. Chop with Turbo, 2 seconds at a time, 4 times. Scrape down the sides.","time":2,"temp":null,"speed":"turbo","rev":false},
+      {"t":"Repeat Turbo, 2 seconds at a time, 4 more times. Scrape down the sides.","time":2,"temp":null,"speed":"turbo","rev":false},
+      {"t":"Add 150 g oil, 2 tsp shrimp paste, the salt and palm sugar, then sauté until aromatic.","time":1320,"temp":120,"speed":1,"rev":false},
+      {"t":"Divide the noodles between bowls. Top with pork, vegetables, prawns and egg, ladle over the broth, then garnish with fried shallots and spring onion. Serve with the sambal. Leftover sambal keeps for up to 2 weeks in the fridge.","time":null,"temp":null,"speed":null,"rev":false}
+    ]
+  },
+  {
+    "id": "sambal-tumis",
+    "title": "Sambal Tumis",
+    "category": "Sauces",
+    "servings": null,
+    "total": 60,
+    "source": {"name":"Thermomix Singapore (Rain Lim)","url":"https://thermomix.com.sg/thermomix-tutorials-nasi-lemak-cake/"},
+    "ingredients": [
+      {"q":"40","u":"g","n":"dried chillies, deseeded and soaked"},
+      {"q":"2","u":"","n":"fresh red chillies"},
+      {"q":"200","u":"g","n":"shallots"},
+      {"q":"8","u":"","n":"garlic cloves"},
+      {"q":"5","u":"","n":"candlenuts"},
+      {"q":"20","u":"g","n":"sugar"},
+      {"q":"50","u":"g","n":"raw sugar"},
+      {"q":"50","u":"g","n":"gula Melaka"},
+      {"q":"2-3","u":"tsp","n":"salt, to taste"},
+      {"q":"140","u":"g","n":"cooking oil (80 g + 60 g)"}
+    ],
+    "steps": [
+      {"t":"Place both chillies, the shallots, garlic, candlenuts, both sugars, 2 tsp salt and 80 g of the oil in the mixing bowl and blend.","time":10,"temp":null,"speed":8,"rev":false},
+      {"t":"Add the remaining 60 g oil and sauté.","time":900,"temp":98,"speed":1,"rev":true},
+      {"t":"Scrape the base of the bowl with the spatula. Add the gula Melaka and cook.","time":900,"temp":120,"speed":1,"rev":true},
+      {"t":"Scrape the base again. If the oil has not split yet, keep cooking until it does.","time":900,"temp":120,"speed":1,"rev":false},
+      {"t":"Taste and add the last teaspoon of salt if needed. Serve with nasi lemak, or use it to stir-fry seafood and kangkung.","time":null,"temp":null,"speed":null,"rev":false}
+    ]
+  },
+  {
+    "id": "dried-shrimp-sambal",
+    "title": "Dried Shrimp Sambal",
+    "category": "Sauces",
+    "servings": null,
+    "total": 60,
+    "source": {"name":"Thermomix Singapore","url":"https://thermomix.com.sg/thermomix-dried-shrimp-sambal/"},
+    "ingredients": [
+      {"q":"150","u":"g","n":"cooking oil"},
+      {"q":"150","u":"g","n":"dried shrimp, washed"},
+      {"q":"40","u":"g","n":"garlic cloves"},
+      {"q":"100","u":"g","n":"shallots"},
+      {"q":"100","u":"g","n":"dried chillies, deseeded and soaked until soft"},
+      {"q":"1","u":"tsp","n":"salt"},
+      {"q":"15","u":"g","n":"sugar"}
+    ],
+    "steps": [
+      {"t":"Place all the ingredients in the mixing bowl and grind. Scrape down the sides of the bowl.","time":20,"temp":null,"speed":10,"rev":false},
+      {"t":"Cook until dark and fragrant.","time":2700,"temp":120,"speed":1,"rev":true},
+      {"t":"Serve as a condiment, or cool and store in a sterilised jar in the fridge.","time":null,"temp":null,"speed":null,"rev":false}
+    ]
+  },
+  {
+    "id": "muah-chee",
+    "title": "Muah Chee (Peanut Mochi)",
+    "category": "Desserts",
+    "servings": null,
+    "total": 45,
+    "source": {"name":"Thermomix Singapore (Caroline Lim)","url":"https://thermomix.com.sg/thermomix-tutorials-muah-chee/"},
+    "ingredients": [
+      {"q":"200","u":"g","n":"roasted peanuts"},
+      {"q":"50","u":"g","n":"sugar"},
+      {"q":"300","u":"g","n":"water"},
+      {"q":"200","u":"g","n":"glutinous rice flour"},
+      {"q":"30","u":"g","n":"oil, plus extra for greasing"},
+      {"q":"1000","u":"g","n":"water, for steaming"}
+    ],
+    "steps": [
+      {"t":"Grind the peanuts and sugar. Transfer to a wide bowl, then clean the mixing bowl.","time":5,"temp":null,"speed":8,"rev":false},
+      {"t":"Place the 300 g water, oil and glutinous rice flour in the mixing bowl and blend. Pour into an oiled steaming plate and set it in the Varoma. Rinse the bowl.","time":60,"temp":null,"speed":6,"rev":false},
+      {"t":"Place the 1000 g steaming water in the mixing bowl, set the Varoma in position and steam.","time":1500,"temp":"Varoma","speed":2,"rev":false},
+      {"t":"Open the Varoma away from you. Cut the dough into bite-size pieces with an oiled scraper and toss them in the peanut sugar.","time":null,"temp":null,"speed":null,"rev":false}
+    ]
+  },
+  {
+    "id": "radish-cake",
+    "title": "Steamed Radish Cake (Lo Bak Go)",
+    "category": "Sides",
+    "servings": null,
+    "total": 390,
+    "source": {"name":"Thermomix Singapore","url":"https://thermomix.com.sg/chinese-radish-cake-by-thermomix/"},
+    "ingredients": [
+      {"q":"150","u":"g","n":"rice flour"},
+      {"q":"30","u":"g","n":"wheat starch"},
+      {"q":"1600","u":"g","n":"water (200 g + 400 g + 1000 g)"},
+      {"q":"2","u":"tsp","n":"salt"},
+      {"q":"40","u":"g","n":"shallots"},
+      {"q":"25","u":"g","n":"dried shrimp, rinsed"},
+      {"q":"40","u":"g","n":"oil, plus extra for greasing"},
+      {"q":"4-5","u":"","n":"dried Chinese mushrooms, soaked and thinly sliced"},
+      {"q":"60","u":"g","n":"Chinese sausage, thinly sliced"},
+      {"q":"400","u":"g","n":"white radish, grated"},
+      {"q":"1","u":"tsp","n":"chicken stock powder"},
+      {"q":"2","u":"tsp","n":"sugar"},
+      {"q":"2","u":"tbsp","n":"spring onion and fried shallots, to garnish"}
+    ],
+    "steps": [
+      {"t":"In a separate bowl, mix the rice flour, wheat starch, salt and 200 g of the water. Rest for 10 minutes, then strain. Grease 5 foil moulds (11 cm).","time":600,"temp":null,"speed":null,"rev":false},
+      {"t":"Place the shallots and dried shrimp in the mixing bowl and chop. Scrape down the sides.","time":10,"temp":null,"speed":6,"rev":false},
+      {"t":"Add the oil, mushrooms and sausage and sauté.","time":300,"temp":120,"speed":"spoon","rev":false},
+      {"t":"Add the radish, 400 g of the water, the stock powder and sugar, then cook.","time":600,"temp":"Varoma","speed":"spoon","rev":false},
+      {"t":"Add the flour mixture and mix.","time":60,"temp":null,"speed":2,"rev":false},
+      {"t":"Spoon into the moulds, oil and smooth the tops, then cover with heatproof wrap. Arrange in the Varoma dish and tray. Clean the mixing bowl.","time":null,"temp":null,"speed":null,"rev":false},
+      {"t":"Place the remaining 1000 g water in the mixing bowl and bring to the boil.","time":480,"temp":"Varoma","speed":1,"rev":false},
+      {"t":"Set the Varoma in position and steam.","time":1800,"temp":"Varoma","speed":1,"rev":false},
+      {"t":"Cool completely, then chill for 5 hours to set.","time":18000,"temp":null,"speed":null,"rev":false},
+      {"t":"Reheat and serve, or cut into sticks and pan-fry until light golden. Garnish with spring onion and fried shallots.","time":null,"temp":null,"speed":null,"rev":false}
+    ]
+  },
+  {
+    "id": "hainanese-chicken-rice",
+    "title": "Hainanese Chicken Rice",
+    "category": "Mains",
+    "servings": 6,
+    "total": 110,
+    "source": {"name":"Thermomix Australia","url":"https://thermomix.com.au/blogs/recipes/winner-winner-hainanese-chicken-dinner"},
+    "ingredients": [
+      {"q":"1","u":"","n":"whole chicken (about 1.7 kg), or 2 of about 1 kg each"},
+      {"q":"2-3","u":"tsp","n":"sea salt, plus 1–2 pinches"},
+      {"q":"6-8","u":"","n":"fresh long red chillies"},
+      {"q":"4","u":"cm","n":"piece fresh ginger, sliced (chilli sauce)"},
+      {"q":"4","u":"","n":"garlic cloves"},
+      {"q":"50","u":"g","n":"lime juice"},
+      {"q":"2","u":"","n":"eschalots, halved"},
+      {"q":"5","u":"cm","n":"piece fresh ginger, sliced (rice and chicken)"},
+      {"q":"2","u":"tbsp","n":"extra virgin olive oil"},
+      {"q":"1000","u":"g","n":"water, plus extra to top up"},
+      {"q":"2","u":"tsp","n":"chicken stock paste"},
+      {"q":"1","u":"","n":"spring onion, halved"},
+      {"q":"1","u":"tbsp","n":"sesame oil, plus ½ tsp"},
+      {"q":"350","u":"g","n":"jasmine rice"},
+      {"q":"2","u":"","n":"pandan leaves"},
+      {"q":"1","u":"tbsp","n":"soy sauce"},
+      {"q":"½","u":"tsp","n":"sugar"},
+      {"q":"1","u":"","n":"cucumber, sliced"},
+      {"q":"4","u":"","n":"tomatoes, sliced"},
+      {"q":"","u":"","n":"fresh coriander, to garnish"}
+    ],
+    "steps": [
+      {"t":"Lay two chopsticks in the Varoma dish so steam can circulate. Rub the chicken with 2–3 tsp salt, set it on the chopsticks and rest for 20–30 minutes.","time":1200,"temp":null,"speed":null,"rev":false},
+      {"t":"Chilli sauce: chop the chillies, 4 cm ginger, 2 garlic cloves, lime juice and 1–2 pinches salt. Set aside in a dipping bowl and rinse the mixing bowl.","time":7,"temp":null,"speed":7,"rev":false},
+      {"t":"Place the eschalots, 1 garlic clove, 1 cm of the ginger and the olive oil in the mixing bowl. Sauté without the measuring cup.","time":180,"temp":120,"speed":2,"rev":true},
+      {"t":"Add the water and stock paste. Put the spring onion and the remaining garlic and ginger inside the chicken and rub 1 tbsp sesame oil over the skin. Set the Varoma in position and steam.","time":3300,"temp":"Varoma","speed":2,"rev":false},
+      {"t":"Set the Varoma aside. Top up the bowl with water to the 1 litre mark. Weigh the rice into the simmering basket and rinse it until the water runs clear.","time":null,"temp":null,"speed":null,"rev":false},
+      {"t":"Insert the basket, add the pandan leaves and return the Varoma. Cook until the chicken is cooked through and its juices run clear.","time":900,"temp":"Varoma","speed":4,"rev":false},
+      {"t":"Keep the rice warm. Mix 2 tbsp of the steaming liquid with the soy sauce, ½ tsp sesame oil and sugar. Portion the chicken, pour over the sauce and serve with the rice, cucumber, tomato, chilli sauce and coriander.","time":null,"temp":null,"speed":null,"rev":false}
+    ]
+  },
+  {
+    "id": "chicken-sausage-rice",
+    "title": "Chicken & Chinese Sausage Rice",
+    "category": "Mains",
+    "servings": 6,
+    "total": 50,
+    "source": {"name":"Thermomix Australia (Lau Bee Lee)","url":"https://thermomix.com.au/blogs/recipes/all-in-one-bowl-chicken-and-chinese-sausage-rice"},
+    "ingredients": [
+      {"q":"20","u":"g","n":"dried shiitake mushrooms, stems removed, sliced"},
+      {"q":"650-700","u":"g","n":"boneless, skinless chicken thighs, cut in 4 cm pieces"},
+      {"q":"40","u":"g","n":"light soy sauce"},
+      {"q":"50","u":"g","n":"oyster sauce"},
+      {"q":"20","u":"g","n":"dark soy sauce"},
+      {"q":"1","u":"tsp","n":"ground white pepper"},
+      {"q":"1","u":"tsp","n":"sesame oil"},
+      {"q":"3","u":"","n":"garlic cloves"},
+      {"q":"20","u":"g","n":"fresh ginger, cut in 1–2 cm pieces"},
+      {"q":"2","u":"","n":"Chinese sausages (about 120 g), sliced"},
+      {"q":"20","u":"g","n":"vegetable oil"},
+      {"q":"360","u":"g","n":"water"},
+      {"q":"30","u":"g","n":"Shaoxing wine (optional)"},
+      {"q":"½","u":"tsp","n":"white sugar"},
+      {"q":"350","u":"g","n":"jasmine rice, rinsed"},
+      {"q":"1-2","u":"","n":"spring onions, sliced, to garnish"}
+    ],
+    "steps": [
+      {"t":"Cover the mushrooms with boiling water and soak for about 10 minutes, then drain.","time":600,"temp":null,"speed":null,"rev":false},
+      {"t":"Mix the chicken with 20 g light soy, 20 g oyster sauce, 10 g dark soy, ½ tsp white pepper and the sesame oil. Marinate for 5 minutes.","time":300,"temp":null,"speed":null,"rev":false},
+      {"t":"Place the garlic and ginger in the mixing bowl and chop. Scrape down the sides.","time":5,"temp":null,"speed":6,"rev":false},
+      {"t":"Add the sausage and vegetable oil and heat.","time":120,"temp":120,"speed":2,"rev":false},
+      {"t":"Add the chicken, mushrooms, water, wine (if using), sugar and the remaining soy sauces, oyster sauce and pepper, then cook.","time":600,"temp":100,"speed":"spoon","rev":true},
+      {"t":"Stir in the rice. Rest the simmering basket on the lid instead of the measuring cup and start Rice Cooker mode on the TM6. The machine sets its own time.","time":null,"temp":null,"speed":null,"rev":false},
+      {"t":"Check the chicken is cooked through. Transfer to a serving bowl, fluff with a fork and garnish with spring onion.","time":null,"temp":null,"speed":null,"rev":false}
+    ]
+  },
+  {
+    "id": "butter-chicken",
+    "title": "Butter Chicken (Murgh Makhani)",
+    "category": "Mains",
+    "servings": 6,
+    "total": 75,
+    "source": {"name":"Thermomix Australia","url":"https://thermomix.com.au/blogs/recipes/murgh-makhani-butter-chicken"},
+    "ingredients": [
+      {"q":"800","u":"g","n":"chicken thigh fillets, each cut in 8 pieces"},
+      {"q":"30","u":"g","n":"lemon juice"},
+      {"q":"¼","u":"tsp","n":"salt (marinade)"},
+      {"q":"150","u":"g","n":"natural yoghurt"},
+      {"q":"120","u":"g","n":"tandoori paste"},
+      {"q":"2","u":"tsp","n":"cumin seeds"},
+      {"q":"2","u":"tsp","n":"coriander seeds"},
+      {"q":"2","u":"cm","n":"cinnamon quill"},
+      {"q":"1","u":"","n":"black cardamom pod"},
+      {"q":"1","u":"tsp","n":"fenugreek seeds"},
+      {"q":"45","u":"g","n":"ghee"},
+      {"q":"180","u":"g","n":"brown onion (1–2), halved"},
+      {"q":"20","u":"g","n":"ginger paste"},
+      {"q":"10","u":"g","n":"garlic paste"},
+      {"q":"1","u":"tsp","n":"salt (sauce)"},
+      {"q":"2","u":"","n":"long green chillies, halved (optional)"},
+      {"q":"20","u":"sprigs","n":"fresh coriander, cut in thirds, plus extra to garnish"},
+      {"q":"400","u":"g","n":"canned whole tomatoes"},
+      {"q":"70","u":"g","n":"water"},
+      {"q":"70","u":"g","n":"cashews, plus extra to garnish"},
+      {"q":"40","u":"g","n":"unsalted butter"},
+      {"q":"1","u":"tsp","n":"garam masala"},
+      {"q":"100","u":"g","n":"whipping cream"}
+    ],
+    "steps": [
+      {"t":"Toss the chicken with the lemon juice and ¼ tsp salt, then coat with the yoghurt and tandoori paste. Marinate in the fridge for at least 20 minutes, or overnight.","time":1200,"temp":null,"speed":null,"rev":false},
+      {"t":"Grill the chicken on a greased, foil-lined tray for 8 minutes, turning every 3–4 minutes, until cooked through and lightly charred.","time":480,"temp":null,"speed":null,"rev":false},
+      {"t":"Roast the cumin, coriander seeds, cinnamon, cardamom and fenugreek in the mixing bowl.","time":120,"temp":"Varoma","speed":1,"rev":false},
+      {"t":"Cool for 1 minute, then mill to a powder. Set the spices aside and do not wash the bowl.","time":60,"temp":null,"speed":10,"rev":false},
+      {"t":"Add the ghee, onion, ginger and garlic pastes, 1 tsp salt, chillies and half the fresh coriander, then chop. Scrape down the sides.","time":3,"temp":null,"speed":7,"rev":false},
+      {"t":"Cook without the measuring cup.","time":600,"temp":100,"speed":1,"rev":false},
+      {"t":"Add the ground spices, avoiding the blades, and cook. Scrape down the sides.","time":60,"temp":100,"speed":1,"rev":false},
+      {"t":"Add the tomatoes, water and cashews. Rest the simmering basket on the lid instead of the measuring cup and cook.","time":420,"temp":100,"speed":"spoon","rev":false},
+      {"t":"Add 20 g of the butter and the remaining coriander. With the measuring cup in place, blend, increasing slowly from speed 4 to speed 8.","time":30,"temp":null,"speed":"4-8","rev":false},
+      {"t":"Add the grilled chicken and garam masala, stir lightly with the spatula, then cook until the chicken is hot.","time":300,"temp":90,"speed":"spoon","rev":true},
+      {"t":"Add the cream and the remaining 20 g butter, stir lightly, then cook until the butter melts. Garnish with cashews and coriander.","time":120,"temp":70,"speed":1,"rev":true}
+    ]
+  },
+  {
+    "id": "coconut-chicken-curry",
+    "title": "Coconut Chicken Curry with Cauliflower Rice",
+    "category": "Mains",
+    "servings": 6,
+    "total": 30,
+    "source": {"name":"Thermomix New Zealand","url":"https://thermomix.co.nz/blogs/recipes/creamy-coconut-chicken-curry"},
+    "ingredients": [
+      {"q":"700","u":"g","n":"cauliflower, cut in 4 cm florets"},
+      {"q":"2","u":"tsp","n":"olive oil"},
+      {"q":"180","u":"g","n":"brown onion (about 1), quartered"},
+      {"q":"1","u":"tsp","n":"garlic paste"},
+      {"q":"1½","u":"tsp","n":"ginger paste"},
+      {"q":"1-2","u":"","n":"green chillies, halved (optional), plus extra to garnish"},
+      {"q":"90","u":"g","n":"tandoori paste"},
+      {"q":"30","u":"g","n":"tomato paste"},
+      {"q":"100","u":"g","n":"water"},
+      {"q":"20","u":"g","n":"almond meal"},
+      {"q":"500","u":"g","n":"chicken thigh fillets, cut in 3 cm pieces"},
+      {"q":"1","u":"tsp","n":"salt"},
+      {"q":"90","u":"g","n":"coconut cream"},
+      {"q":"6","u":"sprigs","n":"fresh coriander"}
+    ],
+    "steps": [
+      {"t":"Chop half the cauliflower (350 g), then transfer it to the Varoma dish.","time":5,"temp":null,"speed":5,"rev":true},
+      {"t":"Chop the remaining cauliflower and add it to the Varoma dish. Clean and dry the bowl.","time":5,"temp":null,"speed":5,"rev":true},
+      {"t":"Place the oil, onion, garlic paste, ginger paste and chillies in the mixing bowl and chop.","time":5,"temp":null,"speed":5,"rev":false},
+      {"t":"Cook the onion mixture.","time":300,"temp":100,"speed":2,"rev":false},
+      {"t":"Add the tandoori paste, tomato paste, water, almond meal, chicken and salt. Set the Varoma in position and steam.","time":480,"temp":"Varoma","speed":1,"rev":true},
+      {"t":"Stir the cauliflower, then steam for a further 4–6 minutes, to your liking. Check the chicken is cooked through and keep the cauliflower warm.","time":240,"temp":"Varoma","speed":1,"rev":true},
+      {"t":"Add the coconut cream and cook. Serve over the cauliflower rice with coriander and green chilli.","time":120,"temp":90,"speed":1,"rev":true}
+    ]
+  },
+  {
+    "id": "red-curry-fish",
+    "title": "Steamed Red Curry Fish",
+    "category": "Mains",
+    "servings": 4,
+    "total": 30,
+    "source": {"name":"Thermomix Australia (Matt Sinclair)","url":"https://thermomix.com.au/blogs/recipes/matt-sinclairs-steamed-red-curry-fish"},
+    "ingredients": [
+      {"q":"60","u":"g","n":"peanut oil"},
+      {"q":"110","u":"g","n":"red curry paste"},
+      {"q":"55","u":"g","n":"brown sugar"},
+      {"q":"55","u":"g","n":"fish sauce"},
+      {"q":"40","u":"g","n":"tamarind paste"},
+      {"q":"2","u":"tsp","n":"chicken stock paste"},
+      {"q":"400","u":"g","n":"water"},
+      {"q":"4","u":"","n":"skinless firm white fish fillets (about 200 g each), cut in 8 x 10 cm pieces"},
+      {"q":"200","u":"g","n":"green beans, cut in 3 cm pieces"},
+      {"q":"125","u":"g","n":"baby corn, cut in 2 cm pieces"},
+      {"q":"270","u":"g","n":"coconut cream"},
+      {"q":"","u":"","n":"coriander and shredded kaffir lime leaves, to garnish"},
+      {"q":"","u":"","n":"cooked rice, to serve (optional)"}
+    ],
+    "steps": [
+      {"t":"Line the Varoma dish with baking paper. Place the oil and curry paste in the mixing bowl, rest the simmering basket on the lid instead of the measuring cup, and cook.","time":300,"temp":120,"speed":2,"rev":false},
+      {"t":"Add the sugar and cook.","time":120,"temp":120,"speed":2,"rev":false},
+      {"t":"Add the fish sauce, tamarind, stock paste and water. Arrange the fish in the Varoma dish and tray and steam for 15–20 minutes, until opaque and flaking.","time":900,"temp":"Varoma","speed":2,"rev":false},
+      {"t":"Set the Varoma aside. Add the beans, corn and coconut cream to the bowl and cook.","time":180,"temp":90,"speed":2,"rev":false},
+      {"t":"Divide the fish between bowls and pour over the vegetables and sauce. Garnish and serve with rice.","time":null,"temp":null,"speed":null,"rev":false}
+    ]
+  },
+  {
+    "id": "chicken-leek-risotto",
+    "title": "Chicken, Spinach & Leek Risotto",
+    "category": "Mains",
+    "servings": 4,
+    "total": 30,
+    "source": {"name":"Thermomix Australia","url":"https://thermomix.com.au/blogs/recipes/stir-free-chicken-spinach-and-leek-risotto"},
+    "ingredients": [
+      {"q":"100","u":"g","n":"Parmesan cheese, cut in 2 cm pieces"},
+      {"q":"2","u":"","n":"garlic cloves"},
+      {"q":"150","u":"g","n":"leeks, cut in pieces"},
+      {"q":"40","u":"g","n":"olive oil"},
+      {"q":"300","u":"g","n":"risotto rice (Arborio or carnaroli)"},
+      {"q":"60","u":"g","n":"white wine"},
+      {"q":"350","u":"g","n":"chicken breast, diced (3 cm)"},
+      {"q":"600","u":"g","n":"water"},
+      {"q":"1","u":"tsp","n":"chicken stock paste, heaped (or 1 stock cube)"},
+      {"q":"3","u":"sprigs","n":"fresh thyme, leaves only"},
+      {"q":"½","u":"tsp","n":"salt"},
+      {"q":"¼","u":"tsp","n":"ground black pepper"},
+      {"q":"100","u":"g","n":"baby spinach"},
+      {"q":"30","u":"g","n":"unsalted butter, diced"}
+    ],
+    "steps": [
+      {"t":"Grate the Parmesan, then set it aside.","time":10,"temp":null,"speed":10,"rev":false},
+      {"t":"Place the garlic, leeks and oil in the mixing bowl and chop. Scrape down the sides.","time":5,"temp":null,"speed":5,"rev":false},
+      {"t":"Sauté the leek mixture.","time":180,"temp":120,"speed":1,"rev":false},
+      {"t":"Add the rice and wine and cook. Scrape the base of the bowl to loosen the rice.","time":180,"temp":120,"speed":2,"rev":true},
+      {"t":"Add the chicken, water, stock, thyme, salt and pepper. Cook for 13–14 minutes, until the rice is tender and the chicken is cooked through.","time":780,"temp":100,"speed":1,"rev":true},
+      {"t":"Fold in the spinach, butter and three quarters of the Parmesan with the spatula. Replace the lid and stand for 2 minutes.","time":120,"temp":null,"speed":null,"rev":false},
+      {"t":"Serve sprinkled with the remaining Parmesan and a little pepper.","time":null,"temp":null,"speed":null,"rev":false}
+    ]
+  },
+  {
+    "id": "chicken-soup",
+    "title": "Chunky Chicken & Mushroom Soup",
+    "category": "Soups",
+    "servings": 4,
+    "total": 30,
+    "source": {"name":"Thermomix Australia","url":"https://thermomix.com.au/blogs/recipes/hug-in-a-mug-chicken-soup-1"},
+    "ingredients": [
+      {"q":"2","u":"sprigs","n":"flat-leaf parsley, leaves only"},
+      {"q":"1","u":"","n":"carrot, cut in pieces"},
+      {"q":"1","u":"stalk","n":"celery, cut in pieces"},
+      {"q":"100","u":"g","n":"brown mushrooms, halved"},
+      {"q":"150","u":"g","n":"brown onion, quartered"},
+      {"q":"50","u":"g","n":"salted butter, cut in pieces"},
+      {"q":"500","u":"g","n":"chicken breast fillets, cut in 2 cm pieces"},
+      {"q":"50","u":"g","n":"plain flour"},
+      {"q":"2","u":"pinches","n":"ground black pepper"},
+      {"q":"800","u":"g","n":"water"},
+      {"q":"1","u":"tbsp","n":"chicken stock paste"}
+    ],
+    "steps": [
+      {"t":"Place the parsley, carrot, celery, mushrooms and onion in the mixing bowl and chop. Scrape down the sides.","time":5,"temp":null,"speed":6,"rev":false},
+      {"t":"Add the butter and sauté.","time":300,"temp":"Varoma","speed":2,"rev":false},
+      {"t":"Add the chicken, flour and pepper and cook.","time":60,"temp":90,"speed":2,"rev":false},
+      {"t":"Add the water and stock paste and cook.","time":900,"temp":100,"speed":1,"rev":false},
+      {"t":"Check the chicken is cooked through. Ladle into mugs or bowls and serve with crusty bread.","time":null,"temp":null,"speed":null,"rev":false}
+    ]
+  },
+  {
+    "id": "pasta-e-fagioli",
+    "title": "Pasta e Fagioli (Italian Bean Soup)",
+    "category": "Soups",
+    "servings": 6,
+    "total": 40,
+    "source": {"name":"Thermomix New Zealand","url":"https://thermomix.co.nz/blogs/recipes/pasta-e-fagioli"},
+    "ingredients": [
+      {"q":"50","u":"g","n":"Parmesan cheese, cut in 3 cm pieces"},
+      {"q":"1","u":"","n":"long red chilli, cut in pieces"},
+      {"q":"1","u":"","n":"garlic clove"},
+      {"q":"50","u":"g","n":"olive oil"},
+      {"q":"1","u":"stalk","n":"celery with leaves, cut in pieces"},
+      {"q":"800","u":"g","n":"canned borlotti beans (2 cans), drained and rinsed"},
+      {"q":"2","u":"","n":"ripe tomatoes, halved"},
+      {"q":"2","u":"tbsp","n":"vegetable stock paste"},
+      {"q":"900","u":"g","n":"water"},
+      {"q":"300","u":"g","n":"small dried pasta (ditali or macaroni)"}
+    ],
+    "steps": [
+      {"t":"Grate the Parmesan for 15–20 seconds, then set it aside. Clean and dry the bowl.","time":15,"temp":null,"speed":10,"rev":false},
+      {"t":"Place the chilli and garlic in the mixing bowl and chop. Scrape down the sides.","time":3,"temp":null,"speed":5,"rev":false},
+      {"t":"Add the olive oil and sauté.","time":180,"temp":120,"speed":1,"rev":false},
+      {"t":"Add the celery, 1 can of the beans, the tomatoes and stock paste. Blend for 15–20 seconds.","time":15,"temp":null,"speed":6,"rev":false},
+      {"t":"Add the water and cook.","time":480,"temp":100,"speed":1,"rev":false},
+      {"t":"Add the pasta and the remaining beans and cook.","time":600,"temp":100,"speed":"spoon","rev":true},
+      {"t":"Transfer to a serving bowl and rest for 5 minutes. Serve hot with the Parmesan.","time":300,"temp":null,"speed":null,"rev":false}
+    ]
+  },
+  {
+    "id": "stock-paste",
+    "title": "Vegetable Stock Paste",
+    "category": "Sauces",
+    "servings": null,
+    "total": 30,
+    "source": {"name":"Thermomix New Zealand","url":"https://thermomix.co.nz/blogs/recipes/vegetable-stock-paste"},
+    "ingredients": [
+      {"q":"200","u":"g","n":"celery stalks, cut in pieces"},
+      {"q":"2","u":"","n":"carrots, cut in pieces"},
+      {"q":"1","u":"","n":"brown onion, halved"},
+      {"q":"1","u":"","n":"tomato, halved"},
+      {"q":"1","u":"","n":"zucchini, cut in pieces"},
+      {"q":"2","u":"","n":"garlic cloves"},
+      {"q":"1","u":"","n":"dried bay leaf (optional)"},
+      {"q":"1-2","u":"sprigs","n":"fresh basil, leaves only"},
+      {"q":"1-2","u":"sprigs","n":"fresh sage, leaves only"},
+      {"q":"1-2","u":"sprigs","n":"fresh rosemary, leaves only"},
+      {"q":"8","u":"sprigs","n":"flat-leaf parsley, leaves only"},
+      {"q":"150","u":"g","n":"rock salt"},
+      {"q":"1","u":"tbsp","n":"olive oil"}
+    ],
+    "steps": [
+      {"t":"Place all the vegetables and herbs in the mixing bowl and chop. Scrape down the sides.","time":10,"temp":null,"speed":6,"rev":false},
+      {"t":"Add the salt and olive oil and cook.","time":1200,"temp":120,"speed":1,"rev":false},
+      {"t":"Blend to a smooth paste, increasing slowly from speed 5 to speed 9.","time":60,"temp":null,"speed":"5-9","rev":false},
+      {"t":"Store in a sealed container in the fridge. Use 1 tbsp per 500 g water. The salt preserves the paste, so freeze it if you use less.","time":null,"temp":null,"speed":null,"rev":false}
+    ]
+  },
+  {
+    "id": "banana-bread",
+    "title": "Two-Step Banana Bread",
+    "category": "Breads",
+    "servings": 12,
+    "total": 110,
+    "source": {"name":"Thermomix Australia","url":"https://thermomix.com.au/blogs/recipes/2-step-banana-bread"},
+    "ingredients": [
+      {"q":"130","u":"g","n":"unsalted butter, softened, plus extra for greasing"},
+      {"q":"350","u":"g","n":"ripe bananas (about 4), cut in pieces"},
+      {"q":"150","u":"g","n":"caster sugar"},
+      {"q":"2","u":"","n":"eggs"},
+      {"q":"220","u":"g","n":"plain flour"},
+      {"q":"2","u":"tsp","n":"baking powder"},
+      {"q":"1","u":"pinch","n":"salt"},
+      {"q":"1","u":"tsp","n":"bicarbonate of soda"},
+      {"q":"100","u":"g","n":"buttermilk"},
+      {"q":"2","u":"tsp","n":"vanilla extract"}
+    ],
+    "steps": [
+      {"t":"Preheat the oven to 180°C and grease a deep loaf tin (25 x 10 x 11 cm).","time":null,"temp":null,"speed":null,"rev":false},
+      {"t":"Place the bananas, butter and sugar in the mixing bowl and mix. Scrape down the sides.","time":20,"temp":null,"speed":6,"rev":false},
+      {"t":"Add all the remaining ingredients and combine.","time":20,"temp":null,"speed":4,"rev":false},
+      {"t":"Pour into the tin and bake at 180°C for 50–60 minutes, until a skewer comes out clean.","time":3000,"temp":null,"speed":null,"rev":false},
+      {"t":"Cool in the tin for 30 minutes, then turn out onto a wire rack.","time":1800,"temp":null,"speed":null,"rev":false}
+    ]
+  },
+  {
+    "id": "brioche",
+    "title": "Easy Brioche",
+    "category": "Breads",
+    "servings": 12,
+    "total": 110,
+    "source": {"name":"Thermomix Australia","url":"https://thermomix.com.au/blogs/recipes/easy-brioche"},
+    "ingredients": [
+      {"q":"80","u":"g","n":"unsalted butter, softened, plus extra for greasing"},
+      {"q":"30","u":"g","n":"white sugar"},
+      {"q":"330","u":"g","n":"milk"},
+      {"q":"3","u":"tsp","n":"dried instant yeast"},
+      {"q":"650","u":"g","n":"baker's flour, plus extra for dusting"},
+      {"q":"1","u":"","n":"egg"},
+      {"q":"1","u":"tsp","n":"salt"}
+    ],
+    "steps": [
+      {"t":"Grease and line a loaf tin (25 x 9 x 11 cm). Place the sugar, milk and yeast in the mixing bowl and warm.","time":120,"temp":37,"speed":1,"rev":false},
+      {"t":"Add the butter, flour, egg and salt and mix.","time":10,"temp":null,"speed":7,"rev":false},
+      {"t":"Knead using dough mode.","time":180,"temp":null,"speed":"dough","rev":false},
+      {"t":"Shape into a ball, place in a large bowl, cover and prove in a warm place.","time":1800,"temp":null,"speed":null,"rev":false},
+      {"t":"Preheat the oven to 200°C. Shape the dough into the tin, cover and prove again.","time":1800,"temp":null,"speed":null,"rev":false},
+      {"t":"Brush with egg wash if you like, then bake at 200°C for 25–30 minutes, until golden brown.","time":1500,"temp":null,"speed":null,"rev":false}
+    ]
+  },
+  {
+    "id": "chocolate-cake",
+    "title": "Easy Chocolate Cake",
+    "category": "Desserts",
+    "servings": 8,
+    "total": 50,
+    "source": {"name":"Thermomix Australia","url":"https://thermomix.com.au/blogs/recipes/too-easy-choolate-cake"},
+    "ingredients": [
+      {"q":"120","u":"g","n":"butter, cut in pieces, plus extra for greasing"},
+      {"q":"2","u":"","n":"eggs"},
+      {"q":"100","u":"g","n":"full cream milk"},
+      {"q":"1","u":"tsp","n":"vanilla extract"},
+      {"q":"120","u":"g","n":"caster sugar"},
+      {"q":"120","u":"g","n":"self-raising flour"},
+      {"q":"30","u":"g","n":"cocoa powder"},
+      {"q":"1","u":"tsp","n":"baking powder"}
+    ],
+    "steps": [
+      {"t":"Preheat the oven to 180°C. Grease and line a 20 cm square cake tin.","time":null,"temp":null,"speed":null,"rev":false},
+      {"t":"Place the butter in the mixing bowl and melt.","time":120,"temp":60,"speed":1,"rev":false},
+      {"t":"Add all the remaining ingredients and mix.","time":15,"temp":null,"speed":5,"rev":false},
+      {"t":"Pour into the tin and bake at 180°C for 30–35 minutes, until a skewer comes out clean.","time":1800,"temp":null,"speed":null,"rev":false},
+      {"t":"Cool in the tin for 5 minutes, then transfer to a wire rack. Serve warm.","time":300,"temp":null,"speed":null,"rev":false}
+    ]
+  },
+  {
+    "id": "carrot-cake",
+    "title": "Carrot Cake with Cream Cheese Frosting",
+    "category": "Desserts",
+    "servings": null,
+    "total": 130,
+    "source": {"name":"Thermomix Australia","url":"https://thermomix.com.au/blogs/recipes/chop-chop-carrot-cake"},
+    "ingredients": [
+      {"q":"100","u":"g","n":"grapeseed oil, plus extra for greasing"},
+      {"q":"300","u":"g","n":"carrots, cut in pieces"},
+      {"q":"3","u":"","n":"eggs"},
+      {"q":"1","u":"tsp","n":"vanilla extract (cake)"},
+      {"q":"100","u":"g","n":"dark brown sugar"},
+      {"q":"220","u":"g","n":"plain flour"},
+      {"q":"2","u":"tsp","n":"bicarbonate of soda"},
+      {"q":"1","u":"tsp","n":"baking powder"},
+      {"q":"2","u":"tsp","n":"ground cinnamon"},
+      {"q":"2","u":"tsp","n":"ground ginger"},
+      {"q":"1","u":"tsp","n":"ground nutmeg"},
+      {"q":"1","u":"tsp","n":"ground cardamom"},
+      {"q":"1","u":"pinch","n":"salt"},
+      {"q":"275","u":"g","n":"canned pineapple pieces, drained"},
+      {"q":"80","u":"g","n":"desiccated coconut, plus extra to decorate"},
+      {"q":"100","u":"g","n":"walnuts or pecans, halved, plus extra to decorate"},
+      {"q":"250","u":"g","n":"cream cheese, cut in pieces"},
+      {"q":"180","u":"g","n":"butter, cut in pieces"},
+      {"q":"230","u":"g","n":"pure icing sugar"},
+      {"q":"1","u":"tsp","n":"vanilla extract (frosting)"}
+    ],
+    "steps": [
+      {"t":"Preheat the oven to 180°C. Grease and line a 23 cm cake tin. Place the carrots in the mixing bowl and grate.","time":5,"temp":null,"speed":6,"rev":false},
+      {"t":"Add the oil, eggs, vanilla, brown sugar, flour, bicarbonate of soda, baking powder, spices and salt, then mix. Scrape down the sides.","time":5,"temp":null,"speed":5,"rev":false},
+      {"t":"Add the pineapple, coconut and nuts and mix.","time":10,"temp":null,"speed":5,"rev":true},
+      {"t":"Pour into the tin and bake at 180°C for 45–60 minutes, until a skewer comes out clean.","time":2700,"temp":null,"speed":null,"rev":false},
+      {"t":"Cool in the tin for 30 minutes, then cool completely on a wire rack. Clean and dry the mixing bowl.","time":1800,"temp":null,"speed":null,"rev":false},
+      {"t":"Frosting: place the cream cheese, butter, icing sugar and vanilla in the mixing bowl and mix.","time":20,"temp":null,"speed":5,"rev":false},
+      {"t":"Spread the frosting over the cold cake and decorate with coconut and nuts.","time":null,"temp":null,"speed":null,"rev":false}
+    ]
+  },
+  {
+    "id": "fruit-sorbet",
+    "title": "Two-Minute Fruit Sorbet",
+    "category": "Desserts",
+    "servings": 8,
+    "total": 10,
+    "source": {"name":"Thermomix New Zealand","url":"https://thermomix.co.nz/blogs/recipes/2-minute-sorbet"},
+    "ingredients": [
+      {"q":"180","u":"g","n":"raw sugar, to taste"},
+      {"q":"1","u":"","n":"egg white"},
+      {"q":"1","u":"","n":"lemon (about 40 g flesh), pith and pips removed"},
+      {"q":"300","u":"g","n":"fresh mixed fruit, cut in 3–4 cm pieces"},
+      {"q":"1000","u":"g","n":"ice cubes"}
+    ],
+    "steps": [
+      {"t":"Place the sugar in the mixing bowl and mill.","time":15,"temp":null,"speed":10,"rev":false},
+      {"t":"Insert the butterfly whisk. Add the egg white and cook without the measuring cup.","time":60,"temp":65,"speed":4,"rev":false},
+      {"t":"Scrape the egg white off the blades, then cook again without the measuring cup. Remove the butterfly whisk.","time":60,"temp":65,"speed":4,"rev":false},
+      {"t":"Add the lemon and fruit and chop.","time":10,"temp":null,"speed":5,"rev":false},
+      {"t":"Add the ice and start Blend mode on the TM6 for 1 min 30 s, helping it along with the spatula through the lid, until smooth. Serve immediately.","time":90,"temp":null,"speed":null,"rev":false}
+    ]
+  }
+]
